@@ -41,10 +41,10 @@ installed. From W01 onward there is also a lab notebook; the badge opens it in G
 | W08 | Midterm review and the evidence audit | [pdf](W08_Midterm_review_and_the_evidence_audit.pdf) · [pptx](W08_Midterm_review_and_the_evidence_audit.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W08_Midterm_review_and_the_evidence_audit.ipynb) |
 | W09 | Patterns, prediction and data leakage | [pdf](W09_Patterns__prediction_and_data_leakage.pdf) · [pptx](W09_Patterns__prediction_and_data_leakage.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W09_Patterns__prediction_and_data_leakage.ipynb) |
 | W10 | Single cells and biological replication | [pdf](W10_Single_cells_and_biological_replication.pdf) · [pptx](W10_Single_cells_and_biological_replication.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W10_Single_cells_and_biological_replication.ipynb) |
-| W11 | Biological AI and the honest model scorecard | [pdf](W11_Biological_AI_and_the_honest_model_scorecard.pdf) · [pptx](W11_Biological_AI_and_the_honest_model_scorecard.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W11_Biological_AI_and_the_honest_model_scorecard.ipynb) |
-| W12 | Protein structures: prediction, confidence and function | [pdf](W12_Protein_structures__prediction__confidence_and_function.pdf) · [pptx](W12_Protein_structures__prediction__confidence_and_function.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W12_Protein_structures__prediction__confidence_and_function.ipynb) |
-| W13 | From a variant to an evidence-based sentence | [pdf](W13_From_a_variant_to_an_evidence_based_sentence.pdf) · [pptx](W13_From_a_variant_to_an_evidence_based_sentence.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W13_From_a_variant_to_an_evidence_based_sentence.ipynb) |
-| W14 | Responsible bioinformatics and your scientific record | [pdf](W14_Responsible_bioinformatics_and_your_scientific_record.pdf) · [pptx](W14_Responsible_bioinformatics_and_your_scientific_record.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W14_Responsible_bioinformatics_and_your_scientific_record.ipynb) |
+| W11 | Spatial transcriptomics: spots, mixtures and neighbours | [pdf](W11_Spatial_transcriptomics.pdf) · [pptx](W11_Spatial_transcriptomics.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W11_Spatial_transcriptomics__spots__mixtures_and_neighbours.ipynb) |
+| W12 | Protein structure files: one atom, two formats | [pdf](W12_Proteins_and_structural_file_formats.pdf) · [pptx](W12_Proteins_and_structural_file_formats.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W12_Protein_structure_files__one_atom__two_formats.ipynb) |
+| W13 | AlphaFold confidence: pLDDT and PAE | [pdf](W13_AlphaFold_and_the_folding_problem.pdf) · [pptx](W13_AlphaFold_and_the_folding_problem.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W13_AlphaFold_confidence__pLDDT_and_PAE.ipynb) |
+| W14 | Reading a protein design campaign | [pdf](W14_De_novo_protein_design.pdf) · [pptx](W14_De_novo_protein_design.pptx) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BMGLab/BFB/blob/main/W14_Reading_a_protein_design_campaign.ipynb) |
 
 ## Lecture slides
 
@@ -62,10 +62,10 @@ The slides shown in the lecture hall, as PDF.
 | W08 | Midterm | — |
 | W09 | Patterns and prediction: clustering, classification, leakage | [pdf](lectures/week-09-patterns-and-prediction-clustering-classification-leakage.pdf) |
 | W10 | Single cells: the matrix, the clusters, and the statistic that breaks | [pdf](lectures/week-10-single-cells-the-matrix-the-clusters-and-the-statistic-that-breaks.pdf) |
-| W11 | Learned models of biology: atlases, foundation models, and the honest scorecard | [pdf](lectures/week-11-learned-models-of-biology-atlases-foundation-models-and-the-honest-scorecard.pdf) |
-| W12 | Predicted structures and the numbers that say do not trust me | [pdf](lectures/week-12-predicted-structures-and-the-numbers-that-say-do-not-trust-me.pdf) |
-| W13 | From a variant to a sentence somebody acts on | [pdf](lectures/week-13-from-a-variant-to-a-sentence-somebody-acts-on.pdf) |
-| W14 | Responsibility: the law, the disclosure, and your name on it | [pdf](lectures/week-14-responsibility-the-law-the-disclosure-and-your-name-on-it.pdf) |
+| W11 | Spatial transcriptomics: putting the cells back where they were | [pdf](lectures/week-11-spatial-transcriptomics-putting-the-cells-back-where-they-were.pdf) |
+| W12 | Proteins have a shape, and the shape is a file | [pdf](lectures/week-12-proteins-have-a-shape-and-the-shape-is-a-file.pdf) |
+| W13 | AlphaFold: the folding problem, solved and not solved | [pdf](lectures/week-13-alphafold-the-folding-problem-solved-and-not-solved.pdf) |
+| W14 | Designing a protein that never existed | [pdf](lectures/week-14-designing-a-protein-that-never-existed.pdf) |
 | Special | Optogenetics: a light switch for nerve cells — the 2026 Nobel Prize in Physiology or Medicine | [pdf](lectures/special-optogenetics-nobel-2026.pdf) |
 
 ## Running the notebooks
