@@ -209,7 +209,7 @@ ASSIGNMENTS = {
         "points": 100,
     },
     "W11": {
-        "title": "Biological AI and the honest model scorecard",
+        "title": "Spatial transcriptomics: spots, mixtures and neighbours",
         "questions": [1, 2, 3],
         "structured": {},
         "answers_from": "responses",
@@ -217,7 +217,7 @@ ASSIGNMENTS = {
         "points": 100,
     },
     "W12": {
-        "title": "Protein structures: prediction, confidence and function",
+        "title": "Protein structure files: one atom, two formats",
         "questions": [1, 2, 3],
         "structured": {},
         "answers_from": "responses",
@@ -225,7 +225,7 @@ ASSIGNMENTS = {
         "points": 100,
     },
     "W13": {
-        "title": "From a variant to an evidence-based sentence",
+        "title": "AlphaFold confidence: pLDDT and PAE",
         "questions": [1, 2, 3],
         "structured": {},
         "answers_from": "responses",
@@ -233,7 +233,7 @@ ASSIGNMENTS = {
         "points": 100,
     },
     "W14": {
-        "title": "Responsible bioinformatics and your scientific record",
+        "title": "Reading a protein design campaign",
         "questions": [1, 2, 3],
         "structured": {},
         "answers_from": "responses",
