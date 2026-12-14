@@ -92,6 +92,7 @@ point of each exercise is the reasoning you attach to numbers nobody else has.
 | [Core_Glossary.pdf](Core_Glossary.pdf) | Terms, English and Turkish |
 | [Formula_and_Audit_Sheet.pdf](Formula_and_Audit_Sheet.pdf) | The formulas and the checks you are expected to apply |
 | [Practice_Assessment.pdf](Practice_Assessment.pdf) | Practice questions. Not the exam, and not a prediction of it |
+| [Term_Project_Handbook.pdf](Term_Project_Handbook.pdf) | **Term project — read first.** The one rule, the report's 8 sections, the scorecard table, the 0–3 marking bands, the AI-use statement and the contribution table. Submission is on EgeDers |
 | [Project_Briefs_and_Rubrics.pdf](Project_Briefs_and_Rubrics.pdf) | What the projects ask for and how they are marked |
 | [Paper_Data_and_Demo_Outputs.pdf](Paper_Data_and_Demo_Outputs.pdf) | Demonstration numbers, so you can work through the questions without a computer |
 | [DATA_CATALOGUE.md](DATA_CATALOGUE.md) | Every dataset used, and where it came from |
